@@ -6,7 +6,7 @@ import '../styles/components/sidebar.sass';
 const Sidebar = () => {
   return (
     <aside id="sidebar">
-        <img src={Avatar} alt="Imagem desenvolverdor" />
+        {/* <img src={Avatar} alt="Imagem desenvolverdor" /> */}
         <p className="title">Desenvolvedor</p>
         <SocialNetworks />
         <p>Informações de contados</p>

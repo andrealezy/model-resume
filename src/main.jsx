@@ -5,7 +5,7 @@ import App from './App.jsx';
 import './styles/main.sass';
 
 createRoot(document.getElementById('root')).render(
-  <StrictMode>
+  // <StrictMode>
     <App />
-  </StrictMode>,
+  // </StrictMode>
 )
